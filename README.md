@@ -9,14 +9,36 @@ Incluye autenticación con roles (user / admin), catálogo de juegos y sección 
 - Node.js
 - Express
 - MongoDB + Mongoose
+- Postman
 - JWT (autenticación)
 - Bcrypt (hash de contraseñas)
+
+URL local: http://localhost:5000
 
 ### Frontend
 - React + Vite
 - React Router
+- TailwindCSS
 - Fetch API
 - CSS
+
+URL local: http://localhost:5173
+
+GameVault/
+├─ backend/
+│ ├─ controllers/ # Lógica de negocio
+│ ├─ models/ # Modelos de datos
+│ ├─ routes/ # Endpoints de la API
+│ ├─ config/ # Configuración de DB y variables
+│ ├─ index.js / app.js # Archivo principal del servidor
+│ └─ .env.example # Ejemplo de variables de entorno
+├─ frontend/
+│ ├─ src/
+│ │ ├─ components/ # Componentes reutilizables
+│ │ ├─ pages/ # Vistas principales
+│ │ └─ App.jsx # Componente raíz
+│ └─ vite.config.js # Configuración de Vite
+└─ README.md
 
 ## 🚀 Funcionalidades
 
@@ -62,5 +84,32 @@ npm install
 npm run dev
 ```
 
+API Endpoints
+Usuarios / Autenticación
+Método	Endpoint	Descripción
+POST	/api/auth/register	Registrar un nuevo usuario
+POST	/api/auth	Login de usuario (genera JWT)
+GET	/api/users	Listar todos los usuarios (Administrador)
+PUT	/api/users/:id	Actualizar datos de un usuario (Administrador)
+DELETE	/api/users/:id	Borrar un usuario (Administrador)
+
+Guías
+Método	Endpoint	Descripción
+GET	/api/guides	Listar todas las guías
+POST	/api/guides	Crear guía (Administrador)
+PUT	/api/guides/:id	Editar guía (Administrador)
+DELETE	/api/guides/:id	Borrar guía (Administrador)
+
+Juegos
+Método	Endpoint	Descripción
+GET	/api/games	Listar juegos
+POST	/api/games	Crear juego (Administrador)
+PUT	/api/games/:id	Editar juego (Administrador)
+DELETE	/api/games/:id	Borrar juego (Administrador)
+
+
 ---
 Proyecto desarrollado por **Gabriel Cerizola**
+
+email: gabriel28989@gmail.com
+wpp: +59895435526
