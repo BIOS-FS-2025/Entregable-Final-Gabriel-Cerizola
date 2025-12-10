@@ -1,0 +1,77 @@
+{
+  "info": {
+    "_postman_id": "guides-collection-001",
+    "name": "GameVault Guides",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar guías",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/guides",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "guides"]
+        }
+      }
+    },
+    {
+      "name": "Crear guía",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Guía de ejemplo\",\n  \"content\": \"Contenido de la guía...\",\n  \"game\": \"Nombre del juego\",\n  \"image\": \"http://link-a-imagen.com/img.jpg\",\n  \"url\": \"http://link-al-video.com\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/guides",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "guides"]
+        }
+      }
+    },
+    {
+      "name": "Editar guía",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Guía editada\",\n  \"content\": \"Contenido actualizado\",\n  \"game\": \"Nombre actualizado\",\n  \"image\": \"http://link-a-imagen-actualizada.com/img.jpg\",\n  \"url\": \"http://link-al-video-actualizado.com\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/guides/{{GUID_ID}}",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "guides", "{{GUID_ID}}"]
+        }
+      }
+    },
+    {
+      "name": "Borrar guía",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/guides/{{GUID_ID}}",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "guides", "{{GUID_ID}}"]
+        }
+      }
+    }
+  ]
+}

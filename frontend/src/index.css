@@ -1,0 +1,82 @@
+/* index.css */
+
+/* ✅ IMPORTS PRIMERO (OBLIGATORIO) */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* ✅ DESPUÉS TAILWIND */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===============================
+   ESTILO GLOBAL GAMER
+   =============================== */
+
+body {
+  font-family: 'Press Start 2P', cursive;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: white;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Scroll suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Botones */
+button {
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Texto neon */
+.text-neon-green {
+  color: #39ff14;
+  text-shadow:
+    0 0 5px #39ff14,
+    0 0 10px #39ff14,
+    0 0 20px #39ff14;
+}
+
+/* Cards */
+.card {
+  background-color: rgba(20, 20, 30, 0.9);
+  border-radius: 1rem;
+  border: 2px solid #39ff14;
+  box-shadow: 0 0 10px #39ff14;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #39ff14;
+}
+
+/* Inputs */
+input, textarea, select {
+  background-color: #0d0d0d;
+  border: 2px solid #39ff14;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  box-shadow: 0 0 10px #39ff14;
+}
+
+/* Navbar */
+nav {
+  background-color: rgba(0,0,0,0.95);
+  border-bottom: 2px solid #39ff14;
+  box-shadow: 0 0 10px #39ff14;
+}
